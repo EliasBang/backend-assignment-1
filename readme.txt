@@ -8,4 +8,4 @@ Jeg bruker settingsActive bool for å bestemme om Settings sin while loop kjøre
 
 Programmet bruker Spectre.Console, men ifølge et raskt Google search så burde det ikke være noe problem å dele det.
 
-Jeg burker Switch statements for å håndtere de ulike valgene.
+Jeg bruker Switch statements for å håndtere de ulike valgene.
